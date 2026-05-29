@@ -1,0 +1,346 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    position:relative;
+
+    background:
+    linear-gradient(to bottom right,
+    #0f172a,
+    #111827,
+    #1e293b);
+
+    color:white;
+}
+
+/* Soft Elegant Blobs */
+
+.blob1,
+.blob2{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    animation:float 8s ease-in-out infinite alternate;
+}
+
+/* Purple Glow */
+
+.blob1{
+
+    width:380px;
+
+    height:380px;
+
+    background:#7c3aed;
+
+    top:-120px;
+
+    left:-120px;
+
+    opacity:0.35;
+}
+
+/* Blue Glow */
+
+.blob2{
+
+    width:420px;
+
+    height:420px;
+
+    background:#3b82f6;
+
+    bottom:-140px;
+
+    right:-140px;
+
+    opacity:0.30;
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    100%{
+        transform:translateY(40px);
+    }
+}
+
+/* Main Glass Container */
+
+.container{
+
+    position:relative;
+
+    width:700px;
+
+    padding:45px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,0.06);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 30px rgba(124,58,237,0.12),
+    inset 0 0 20px rgba(255,255,255,0.04);
+
+    text-align:center;
+
+    z-index:10;
+
+    animation:fadeUp 1.2s ease;
+}
+
+/* Fade Animation */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Heading */
+
+.container h1{
+
+    font-size:52px;
+
+    margin-bottom:35px;
+
+    color:#f8fafc;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,0.2);
+}
+
+/* Timer Box */
+
+.timer-box{
+
+    padding:65px 20px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    box-shadow:
+    inset 0 0 20px rgba(255,255,255,0.04),
+    0 0 20px rgba(124,58,237,0.10);
+}
+
+/* Timer */
+
+.timer{
+
+    font-size:92px;
+
+    font-weight:700;
+
+    letter-spacing:4px;
+
+    color:white;
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,0.3),
+    0 0 20px rgba(124,58,237,0.5);
+}
+
+/* Buttons */
+
+.buttons{
+
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:18px;
+}
+
+/* Button Style */
+
+.buttons button{
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+/* Hover */
+
+.buttons button:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,0.14);
+
+    box-shadow:
+    0 0 15px rgba(124,58,237,0.25);
+}
+
+/* Lap Section */
+
+.laps{
+
+    margin-top:40px;
+
+    text-align:left;
+}
+
+/* Lap Title */
+
+.laps h2{
+
+    margin-bottom:15px;
+
+    font-size:28px;
+
+    color:#f8fafc;
+}
+
+/* Lap List */
+
+#lapList{
+
+    list-style:none;
+
+    max-height:220px;
+
+    overflow-y:auto;
+}
+
+/* Lap Item */
+
+#lapList li{
+
+    background:rgba(255,255,255,0.06);
+
+    padding:15px;
+
+    margin-bottom:12px;
+
+    border-radius:14px;
+
+    font-size:18px;
+
+    transition:0.3s;
+}
+
+/* Hover */
+
+#lapList li:hover{
+
+    transform:translateX(5px);
+
+    background:rgba(255,255,255,0.10);
+}
+
+/* Scrollbar */
+
+#lapList::-webkit-scrollbar{
+    width:6px;
+}
+
+#lapList::-webkit-scrollbar-thumb{
+    background:#7c3aed;
+    border-radius:10px;
+}
+
+/* Responsive */
+
+@media(max-width:800px){
+
+    .container{
+
+        width:92%;
+
+        padding:30px 20px;
+    }
+
+    .timer{
+
+        font-size:55px;
+    }
+
+    .buttons{
+
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:500px){
+
+    .timer{
+
+        font-size:38px;
+    }
+
+    .container h1{
+
+        font-size:36px;
+    }
+
+    .buttons{
+
+        grid-template-columns:1fr;
+    }
+}

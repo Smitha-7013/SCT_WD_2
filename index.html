@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Background Glow -->
+
+    <div class="blob1"></div>
+    <div class="blob2"></div>
+
+    <!-- Main Stopwatch -->
+
+    <div class="container">
+
+        <h1>⌚ Stopwatch</h1>
+
+        <!-- Timer -->
+
+        <div class="timer-box">
+
+            <div class="timer">
+
+                <span id="minutes">00</span>
+                :
+                <span id="seconds">00</span>
+                :
+                <span id="milliseconds">00</span>
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button id="startBtn">Start</button>
+
+            <button id="pauseBtn">Pause</button>
+
+            <button id="resetBtn">Reset</button>
+
+            <button id="lapBtn">Lap</button>
+
+        </div>
+
+        <!-- Lap Section -->
+
+        <div class="laps">
+
+            <h2>Lap Records</h2>
+
+            <ul id="lapList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
